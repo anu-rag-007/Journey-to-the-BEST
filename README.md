@@ -14,7 +14,7 @@ The goal of this repository is simple:
 
 ## About This Repository
 
-`Journey-to-the-BEST` is my chchronological AI/ML Learning log.
+`Journey-to-the-BEST` is my chronological AI/ML Learning log.
 
 Each week represents a focused stage of learning, with notebooks, experiments, implementations, results, and observations.
 
