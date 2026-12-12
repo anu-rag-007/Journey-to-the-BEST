@@ -1,6 +1,6 @@
 # Journey to the BEST
 
-> **A hands-on journey from Machine Learning fundamentals to Deep Learning, Generative AI, and research-oriented AI systems.**
+> **A hands-on journey from Machine Learning fundamentals to Deep Learning, Generative - AI and research-oriented AI systems.**
 
 This repository documents my progression as a **B.Tech CSE (AI & ML) student**, with a focus on learning by building rather than only following theory.
 
@@ -14,7 +14,7 @@ The goal of this repository is simple:
 
 ## About This Repository
 
-`Journey-to-the-BEST` is my chronological ML/AI learning log.
+`Journey-to-the-BEST` is my chchronological AI/ML Learning log.
 
 Each week represents a focused stage of learning, with notebooks, experiments, implementations, results, and observations.
 
